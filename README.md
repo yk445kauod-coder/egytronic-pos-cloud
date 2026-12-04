@@ -22,3 +22,7 @@ Reports screen, receipt printing, customers, refunds, multi-branch, plan limits 
 
 ## Deploy
 Import the repo in Vercel (or Cloudflare Pages) and set the two `NEXT_PUBLIC_*` variables. CI (`.github/workflows/ci.yml`) builds and typechecks on every push.
+
+---
+
+Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
