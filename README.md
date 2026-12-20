@@ -1,5 +1,8 @@
 # Egytronic POS Cloud
 
+> **Status: early.** Checkout, stock and RLS work end to end; reports, receipts,
+> customers, refunds and tests are not built yet. The list below is the honest scope.
+
 Bilingual (Arabic/English, RTL) multi-tenant cloud POS.
 
 **Stack:** Next.js 15 (App Router) + React 19 + TypeScript (strict) + Tailwind CSS + Zustand + Supabase (Postgres, Auth, Realtime, Row Level Security).
