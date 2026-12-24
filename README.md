@@ -1,5 +1,7 @@
 # Egytronic POS Cloud
 
+<p align="center"><img src="brand/banner.svg" alt="Egytronic Cloud - multi-tenant POS in the cloud" width="100%"></p>
+
 > **Status: early.** Checkout, stock and RLS work end to end; reports, receipts,
 > customers, refunds and tests are not built yet. The list below is the honest scope.
 
