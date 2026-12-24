@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-The same cart as the desktop POS, in a lighter accent: same family, different deployment.
+Lettermark `EC`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 
