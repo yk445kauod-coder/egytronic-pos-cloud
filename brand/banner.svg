@@ -11,8 +11,9 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#34d399">EC</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#34d399" opacity="0.55"/>
+    <path d="M28 76 H100 L90 106 H38 Z" fill="none" stroke="#34d399" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M28 76 L22 60" stroke="#34d399" stroke-width="7" stroke-linecap="round"/>
+    <path d="M42 46 A12 12 0 0 1 62 40 A10 10 0 0 1 80 46 A9 9 0 0 1 78 62 H44 A10 10 0 0 1 42 46 Z" fill="#a7f3d0"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="74" font-weight="700" letter-spacing="-2" fill="#f8fafc">Egytronic Cloud</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#34d399">multi-tenant POS in the cloud</text>

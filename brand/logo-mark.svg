@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Egytronic Cloud">
   <rect width="128" height="128" rx="26" fill="#0b0f14"/>
-  <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#34d399">EC</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#34d399" opacity="0.55"/>
+  <path d="M28 76 H100 L90 106 H38 Z" fill="none" stroke="#34d399" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M28 76 L22 60" stroke="#34d399" stroke-width="7" stroke-linecap="round"/>
+    <path d="M42 46 A12 12 0 0 1 62 40 A10 10 0 0 1 80 46 A9 9 0 0 1 78 62 H44 A10 10 0 0 1 42 46 Z" fill="#a7f3d0"/>
 </svg>
